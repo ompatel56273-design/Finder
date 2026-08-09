@@ -1,0 +1,15 @@
+for frontend 
+
+cd frontend
+npm start
+
+
+for backend
+
+cd backend
+node server.js
+
+for ai 
+
+cd ai_service
+python app.py
